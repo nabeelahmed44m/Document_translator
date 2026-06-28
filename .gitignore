@@ -1,0 +1,48 @@
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.claude
+
+
+# Uploaded files and translation outputs
+backend/uploads/
+backend/outputs/
+backend/ct2_models/
+
+# Argostranslate downloaded packages (cached in home dir, not project)
+~/.local/share/argos-translate/
+
+# Logs
+*.log
+/tmp/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test files
+*.tmp
+test_*.pdf
+test_*.txt
+test_*.png
